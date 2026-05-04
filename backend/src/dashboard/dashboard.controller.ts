@@ -1,0 +1,23 @@
+import { Controller, Get, UseGuards } from '@nestjs/common';
+import { DashboardService } from './dashboard.service';
+import { JwtAuthGuard } from '../auth/jwt-auth.guard';
+import { Roles } from '../auth/roles.decorator';
+import { RolesGuard } from '../auth/roles.guard';
+
+@Controller('dashboard')
+@UseGuards(JwtAuthGuard, RolesGuard)
+export class DashboardController {
+  constructor(private readonly dashboardService: DashboardService) {}
+
+  @Get('summary')
+  @Roles('admin', 'manager')
+  async summary() {
+    return this.dashboardService.getSummary();
+  }
+
+  @Get('charts')
+  @Roles('admin', 'manager')
+  async charts() {
+    return this.dashboardService.getChartData();
+  }
+}

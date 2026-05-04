@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { globalThis as globalThis_ } from './globalThis.mjs';\nconst DOMException = typeof globalThis_.DOMException !== 'undefined' ? globalThis_.DOMException : Error;\nexport { DOMException };","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

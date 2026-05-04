@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { DOMException } from '../_internal/DOMException.mjs';\nclass AbortError extends DOMException {\n  constructor(message = 'The operation was aborted') {\n    super(message);\n  }\n}\nexport { AbortError };","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

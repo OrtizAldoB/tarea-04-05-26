@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const TramiteState = {\n  EN_PROCESO: 'EN PROCESO',\n  TERMINADO: 'TERMINADO',\n  DECLARADO: 'DECLARADO',\n  PARA_COBRO: 'PARA COBRO',\n  COBRADO: 'COBRADO',\n  ARCHIVO: 'ARCHIVO',\n  INACTIVO: 'INACTIVO'\n};","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

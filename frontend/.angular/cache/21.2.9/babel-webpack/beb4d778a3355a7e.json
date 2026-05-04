@@ -1,0 +1,1 @@
+{"ast":null,"code":"function isEqualsSameValueZero(value, other) {\n  return value === other || Number.isNaN(value) && Number.isNaN(other);\n}\nexport { isEqualsSameValueZero };","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

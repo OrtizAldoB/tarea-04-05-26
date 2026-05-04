@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { DOMException } from '../_internal/DOMException.mjs';\nclass TimeoutError extends DOMException {\n  constructor(message = 'The operation was timed out') {\n    super(message);\n  }\n}\nexport { TimeoutError };","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

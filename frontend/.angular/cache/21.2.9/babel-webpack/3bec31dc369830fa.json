@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { globalThis as globalThis_ } from '../_internal/globalThis.mjs';\nfunction isBuffer(x) {\n  return typeof globalThis_.Buffer !== 'undefined' && globalThis_.Buffer.isBuffer(x);\n}\nexport { isBuffer };","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

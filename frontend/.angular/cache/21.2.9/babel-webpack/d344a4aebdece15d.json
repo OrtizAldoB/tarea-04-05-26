@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { isPlainObject } from './isPlainObject.mjs';\nfunction isEmptyObject(value) {\n  return isPlainObject(value) && Object.keys(value).length === 0;\n}\nexport { isEmptyObject };","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

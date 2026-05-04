@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { limitAsync } from './limitAsync.mjs';\nfunction mapAsync(array, callback, options) {\n  if (options?.concurrency != null) {\n    callback = limitAsync(callback, options.concurrency);\n  }\n  return Promise.all(array.map(callback));\n}\nexport { mapAsync };","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

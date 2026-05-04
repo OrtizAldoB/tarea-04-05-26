@@ -1,0 +1,1 @@
+{"ast":null,"code":"const globalThis_ = typeof globalThis === 'object' && globalThis || typeof window === 'object' && window || typeof self === 'object' && self || typeof global === 'object' && global || function () {\n  return this;\n}() || Function('return this')();\nexport { globalThis_ as globalThis };","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}
